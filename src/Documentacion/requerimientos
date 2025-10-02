@@ -1,0 +1,22 @@
+Proyecto 2
+    Requerimientos funcionales
+        Todo medico debe autenticarse con cedula y contraseña, en caso de no existir debera permitir hacer su registro,
+        con los datos no de identificacion, nombre y apellidos, barrio, telefono, nunmero de telefono y especialidad
+
+        debe permitir abrir el listado de las citas que tiene para el mismo dia, sonde visualice no de identificacion,
+        nombre del paciente y su edad
+
+        el medico podra seleccionar un pacoiente para su atencion generando la descripcion de la cita y la formula medica
+        y los examenes recomendados (si hay) que deberan llegar al paciente via correo electronico
+
+        un medico podra finalizar la cita al finalizar la atencion con observaciones de asistencia cuando un paciente no
+        se presente (estados de citas)
+
+        al finalizar el dia el medico visualizara el listado de citas atentidas, y con inasistencia seleccionando una fecha
+        para visualizar
+
+        la informacion debera persistirse en archivos en binario, usando la libreria
+
+        el estudiante podra adicionar funcionalidades o datos, en pro de mejorar el producto final
+    Requerimientos no funcionales
+
